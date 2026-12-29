@@ -1,0 +1,22 @@
+{
+    "boosting_type": "gbdt",
+    "class_weight": null,
+    "colsample_bytree": 0.9878338511058234,
+    "importance_type": "gain",
+    "learning_rate": 0.06527049783033254,
+    "max_depth": 4,
+    "min_child_samples": 33,
+    "min_child_weight": 0.001,
+    "min_split_gain": 0.0,
+    "n_estimators": 420,
+    "n_jobs": 2,
+    "num_leaves": 17,
+    "objective": null,
+    "random_state": 42,
+    "reg_alpha": 0.0,
+    "reg_lambda": 0.0,
+    "subsample": 0.8281775897621597,
+    "subsample_for_bin": 200000,
+    "subsample_freq": 1,
+    "verbosity": -1
+}
